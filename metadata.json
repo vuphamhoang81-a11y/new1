@@ -1,0 +1,6 @@
+{
+  "name": "Timberhold",
+  "description": "A mobile-friendly 2D top-down colony survival game. Assign villagers by day, fortify walls, and survive zombie waves by night.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
